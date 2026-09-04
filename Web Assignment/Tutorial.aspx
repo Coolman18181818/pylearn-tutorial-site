@@ -4,7 +4,7 @@
 <head runat="server">
     <title>Tutorial — PyLearn</title>
     <link href="style.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono&display=swap" rel="stylesheet" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/toolbar/prism-toolbar.min.css" rel="stylesheet" />
 </head>
@@ -20,13 +20,13 @@
                     <a href="Tutorials.aspx" class="nav-link">Tutorials</a>
                     <a href="about.html" class="nav-link">About</a>
                     <a href="Login.aspx" class="nav-link">Login</a>
-                    <a href="Register.aspx" class="nav-link primary">Sign Up</a>
+                    <a href="Register.aspx" class="nav-link primary">Sign Up 🚀</a>
                 </div>
             </div>
         </nav>
 
-        <!-- Tutorial header -->
-        <div class="tutorial-header">
+        <!-- Tutorial header (color set by code-behind) -->
+        <div class="tutorial-header" runat="server" id="tutHeader">
             <div class="tutorial-header-inner">
                 <div class="breadcrumb">
                     <a href="Default.aspx">Home</a> / <a href="Tutorials.aspx">Tutorials</a> / <span runat="server" id="lblCrumb">Tutorial</span>
@@ -39,7 +39,7 @@
             </div>
         </div>
 
-        <!-- ============ TUTORIAL 1: SETUP ============ -->
+        <!-- TUTORIAL 1: SETUP -->
         <div id="tut1" runat="server" visible="false" class="tutorial-content">
             <p>Welcome to PyLearn! Before we start playing with images, audio, and animations, we need to set up your Python environment. This tutorial takes you from an empty computer to a fully working Python setup ready for image and special effects work.</p>
 
@@ -99,7 +99,7 @@ print(f"Arcade version: {arcade.VERSION}")</code></pre>
             </div>
         </div>
 
-        <!-- ============ TUTORIAL 2: PILLOW ============ -->
+        <!-- TUTORIAL 2: PILLOW -->
         <div id="tut2" runat="server" visible="false" class="tutorial-content">
             <p><strong>Pillow</strong> is the most popular Python library for opening, inspecting, and manipulating image files. It's a friendly fork of the older PIL (Python Imaging Library) and supports over 30 file formats including JPEG, PNG, GIF, and TIFF.</p>
 
@@ -193,7 +193,7 @@ img.show()</code></pre>
             </div>
         </div>
 
-        <!-- ============ TUTORIAL 3: OPENCV CAMERA ============ -->
+        <!-- TUTORIAL 3: OPENCV -->
         <div id="tut3" runat="server" visible="false" class="tutorial-content">
             <p><strong>OpenCV</strong> (Open Source Computer Vision Library) is the industry standard for real-time image and video processing in Python. In this tutorial, you'll open your webcam, capture photos with a keypress, and record video files.</p>
 
@@ -303,7 +303,7 @@ cv2.destroyAllWindows()</code></pre>
             </div>
         </div>
 
-        <!-- ============ TUTORIAL 4: AUDIO ============ -->
+        <!-- TUTORIAL 4: AUDIO -->
         <div id="tut4" runat="server" visible="false" class="tutorial-content">
             <p><strong>PyAudio</strong> lets you capture audio from your microphone and play it back or save it as a WAV file. This tutorial covers recording microphone audio and saving it in the standard WAV format.</p>
 
@@ -425,7 +425,7 @@ print("Saved to", outputFile)</code></pre>
             </div>
         </div>
 
-        <!-- ============ TUTORIAL 5: SCREEN RECORDING ============ -->
+        <!-- TUTORIAL 5: SCREEN RECORDING -->
         <div id="tut5" runat="server" visible="false" class="tutorial-content">
             <p><strong>PyScreenRecorder</strong> is a simple library for capturing your screen as a video file, with optional mouse-cursor tracking. Perfect for making tutorial videos or software demos.</p>
 
@@ -492,7 +492,7 @@ print("Recording finished.")</code></pre>
             </div>
         </div>
 
-        <!-- ============ TUTORIAL 6: ARCADE SPRITE ============ -->
+        <!-- TUTORIAL 6: ARCADE SPRITE -->
         <div id="tut6" runat="server" visible="false" class="tutorial-content">
             <p><strong>Arcade</strong> is a modern Python library for creating 2D games. In this final tutorial, you'll build a sprite-sheet animation — the technique used in every 2D game to make characters walk, jump, and attack. This puts everything you've learned about images and timing together into an interactive experience.</p>
 
@@ -653,7 +653,6 @@ arcade.run()</code></pre>
             <p>Built for CT050-3-2-WAPP · Asia Pacific University</p>
         </footer>
 
-        <!-- Prism.js for syntax highlighting -->
         <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>

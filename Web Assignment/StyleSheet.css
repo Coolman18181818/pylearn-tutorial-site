@@ -1,0 +1,108 @@
+﻿:root {
+    --cream: #FBF7F0; /*     var : source     */
+    --ink: #1A1D2E;
+    --coral: #DC7C6F;
+    --navy: #1E3A5F;
+    --oldlace2: #FDF5E6;
+    --floralwhite: #FFFAF0;
+    --font-serif: 'Fraunces', Georgia, serif;
+    --font-sans: 'Nunito', sans-serif;
+}
+
+*{ /* universal selector -> implements to every single element on that page */
+   margin: 0;     /* <h1>, <ul>, <body> all has different margin size */
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body{     /* implements to every elements inside body */
+    font-family:var(--font-sans);
+    background: var(--cream);  
+    color: var(--ink);
+    line-height: 1.6;  
+}
+
+.nav {
+    position: sticky;
+   top: 0;
+    background: var(--floralwhite);
+    backdrop-filter: blur(12px);
+}
+
+.nav-inner {
+ 
+    margin: 0 auto;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.brand {     /* PARENT of ".brand-mark" inheritance font-size. Reason: ".brand-mark" does not have 'font-size' */
+    display: flex;  /* put childeren 'branch-mark' */
+    align-items: center;
+    gap: 10px;
+    font-weight: 1200;
+    font-size: 22px;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 32px;                     
+    height: 32px;    
+    background: var(--navy);
+    color: white;
+    border-radius: 8px; /* makr the 'P' with border-radius */
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+}
+
+.nav-links {
+    display: flex;
+    gap: 4px;
+}
+
+.nav-link {
+    padding: 8px 14px;
+    color: var(--ink);
+    text-decoration: none;
+   
+}
+
+
+.side-top{
+    color: var(--coral);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    
+}
+
+.title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1;    /* line distance between each line*/
+    color: var(--ink);
+}
+
+.highlight {
+    color: var(--coral);
+    font-style: italic;
+}
+
+.description {
+    font-size: 18px;
+    color: #6B6B76;
+    max-width: 500px; /* the width size  that text only can stay within it */
+    margin-top: 16px; /* distance between above line or any element */
+
+}
+
+ h1{
+    color: beige;
+    font-size: 48px;
+    font-family:'Nunito', sans-serif;
+ }
+

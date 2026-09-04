@@ -4,7 +4,7 @@ namespace Web_Assignment
 {
     public partial class Tutorial : System.Web.UI.Page
     {
-        // Tutorial metadata — later this comes from the database
+        // Tutorial metadata
         private string[] titles = {
             "Setup & Basics",
             "Pillow Image Basics",
@@ -29,7 +29,6 @@ namespace Web_Assignment
             // Read ?id= from URL, default to 1
             int id = 1;
             int.TryParse(Request.QueryString["id"], out id);
-
             if (id < 1 || id > 6) id = 1;
 
             // Show only the matching tutorial panel
@@ -40,7 +39,7 @@ namespace Web_Assignment
             tut5.Visible = (id == 5);
             tut6.Visible = (id == 6);
 
-            // Set page metadata
+            // Set metadata
             int idx = id - 1;
             Page.Title = "Module " + id + ": " + titles[idx] + " — PyLearn";
             lblCrumb.InnerText = "Module " + id;
@@ -48,6 +47,9 @@ namespace Web_Assignment
             lblDifficulty.InnerText = difficulties[idx];
             lblDifficulty.Attributes["class"] = "tag tag-" + difficulties[idx].ToLower();
             lblDuration.InnerText = durations[idx];
+
+            // Color the tutorial header per module (matches card colors)
+            tutHeader.Attributes["class"] = "tutorial-header tutorial-header-" + id;
 
             // Previous button
             if (id > 1)

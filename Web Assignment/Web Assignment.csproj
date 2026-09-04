@@ -154,7 +154,10 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="about2.html" />
+    <Content Include="Background_Design.html" />
     <Content Include="register.aspx" />
+    <Content Include="StyleSheet.css" />
     <Content Include="test.aspx" />
     <Content Include="Tutorial.aspx" />
     <Content Include="Tutorials.aspx" />
@@ -170,7 +173,6 @@
   <ItemGroup>
     <Content Include="about.html" />
     <Content Include="JavaScript.js" />
-    <Content Include="style.css" />
     <Content Include="Default.aspx" />
   </ItemGroup>
   <ItemGroup>

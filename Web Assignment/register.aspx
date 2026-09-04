@@ -22,7 +22,7 @@
             <asp:Label Text="Full Name" runat="server" /><br />
             <asp:TextBox ID="txtName" runat="server" CssClass="input-box" 
                 placeholder="Enter your full name" /><br />
-            <asp:RequiredFieldValidator ControlToValidate="txtName"       <!-- validators controls -->
+            <asp:RequiredFieldValidator ControlToValidate="txtName"      
                 ErrorMessage="Name is required." ForeColor="Red" 
                 runat="server" /><br />
 
@@ -32,14 +32,14 @@
             <asp:RequiredFieldValidator ControlToValidate="txtEmail"
                 ErrorMessage="Email is required." ForeColor="Red" 
                 runat="server" />
-            <asp:RegularExpressionValidator ControlToValidate="txtEmail"       <!-- validators controls -->
+            <asp:RegularExpressionValidator ControlToValidate="txtEmail"       
                 ValidationExpression="\S+@\S+\.\S+" ForeColor="Red"
                 ErrorMessage="Invalid email format." runat="server" /><br />
 
-            <asp:Label Text="Password" runat="server" /><br />              <!-- this is C#/.Net markup -->
+            <asp:Label Text="Password" runat="server" /><br />             
             <asp:TextBox ID="txtPassword" runat="server" CssClass="input-box"
                 TextMode="Password" placeholder="Enter password" /><br />
-            <asp:RequiredFieldValidator ControlToValidate="txtPassword"       <!-- validators controls -->
+            <asp:RequiredFieldValidator ControlToValidate="txtPassword"       
                 ErrorMessage="Password is required." ForeColor="Red" 
                 runat="server" /><br />
 
