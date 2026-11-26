@@ -1,65 +1,78 @@
-﻿:root {
-    --cream: #FBF7F0; /*     var : source     */
+﻿/* ===== VARIABLES ===== */
+:root {
+    --cream: #FBF7F0;
     --ink: #1A1D2E;
     --coral: #DC7C6F;
     --navy: #1E3A5F;
-    --oldlace2: #FDF5E6;
     --floralwhite: #FFFAF0;
-    --font-serif: 'Fraunces', Georgia, serif;
     --font-sans: 'Nunito', sans-serif;
+    --start-learning: #142A47;
+    /* Pogress Bar Icon colour */
+    --icon_yellow: #FFF3BF;
+    --icon_mint: #D3F9D8;
+    --icon_coral: #FFE0D6;
+    --icon_purple: #E8D6FF;
+
+    --line: #E5DFCF;
 }
 
-*{ /* universal selector -> implements to every single element on that page */
-   margin: 0;     /* <h1>, <ul>, <body> all has different margin size */
-   padding: 0;
-   box-sizing: border-box;
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{     /* implements to every elements inside body */
-    font-family:var(--font-sans);
-    background: var(--cream);  
+/* ===== BODY ===== */
+body {
+    font-family: var(--font-sans);
+    background: var(--cream);
     color: var(--ink);
-    line-height: 1.6;  
+    line-height: 1.6;
 }
 
+/* ========================== NAVBAR ================== */
 .nav {
-    position: sticky;
-   top: 0;
+    position:sticky;
+    top: 0;
     background: var(--floralwhite);
-    backdrop-filter: blur(12px);
+
+
 }
 
 .nav-inner {
- 
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 20px 20px;
+    padding: 20px 60px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
-.brand {     /* PARENT of ".brand-mark" inheritance font-size. Reason: ".brand-mark" does not have 'font-size' */
-    display: flex;  /* put childeren 'branch-mark' */
+.brand {
+    display: flex;
     align-items: center;
     gap: 10px;
-    font-weight: 1200;
+    font-weight: 700;
     font-size: 22px;
     color: var(--navy);
     text-decoration: none;
 }
 
 .brand-mark {
-    width: 32px;                     
-    height: 32px;    
+    width: 32px;
+    height: 32px;
     background: var(--navy);
     color: white;
-    border-radius: 8px; /* makr the 'P' with border-radius */
+    border-radius: 8px;
     display: grid;
     place-items: center;
     font-weight: 900;
+    font-size: 16px;
 }
 
 .nav-links {
-    display: flex;
+    display: flex;  /* automatically put side by side */
     gap: 4px;
 }
 
@@ -67,24 +80,34 @@ body{     /* implements to every elements inside body */
     padding: 8px 14px;
     color: var(--ink);
     text-decoration: none;
-   
+    font-weight: 500;
+    border-radius: 8px;
 }
 
+.nav-link:hover {
+    background: #E5DFCF;
+    color: var(--navy);
+}
 
-.side-top{
+/* ====================== HERO SECTION ===================*/
+/* ======= EYEBROW TEXT ===== */
+.side-top {
     color: var(--coral);
     font-weight: 700;
     font-size: 13px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    
+    margin-bottom: 20px;
 }
 
+/* ===== MAIN TITLE ===== */
 .title {
     font-size: 56px;
-    font-weight: 700;
-    line-height: 1;    /* line distance between each line*/
+    font-weight: 800;
+    line-height: 1.1;
     color: var(--ink);
+    max-width: 700px;
+    margin-bottom: 20px;
 }
 
 .highlight {
@@ -92,17 +115,365 @@ body{     /* implements to every elements inside body */
     font-style: italic;
 }
 
+/* ===== DESCRIPTION ===== */
 .description {
     font-size: 18px;
     color: #6B6B76;
-    max-width: 500px; /* the width size  that text only can stay within it */
-    margin-top: 16px; /* distance between above line or any element */
-
+    max-width: 500px;
+    line-height: 1.6;
+    margin-bottom: 36px;
 }
 
- h1{
-    color: beige;
-    font-size: 48px;
-    font-family:'Nunito', sans-serif;
- }
+/* ==========================  HERO SECTION ===================== */
+.hero {
+    padding: 80px 30px 70px; /* up, left right , bottom */
+}
 
+/* ===== BUTTONS ===== */
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.btn-start-learning {
+    display: inline-block;
+    text-decoration: none;  /* For 'links' -> to cancel out the underline */
+    padding: 14px 28px;     /* top/bottom , left/right */
+    border-radius: 15px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: var(--font-sans);
+    background: var(--navy);
+    color: white;
+}
+
+.btn-start-learning:hover {
+    background: var(--start-learning);
+}
+
+.btn-see-progress {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 15px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: var(--font-sans);
+    background: white;
+    color: var(--ink);
+    border: 1.5px solid #E5DFCF;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.btn-see-progress:hover {
+    background: var(--cream);
+    border-color: var(--navy);
+}
+
+
+
+
+
+
+/* ==================================== PROGRESS CARD ==================================== */
+.progress-wrap {
+    max-width: 1200px;
+    margin: -40px auto 0; /* negative margin pulls it up over hero */
+    padding: 0 30px;
+    position: relative;
+    z-index: 10;
+}
+
+.progress-card {
+    background: white;
+    border: 1px solid #E5DFCF;
+    border-radius: 20px;
+    padding: 32px 36px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+
+.progress-card-head {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 10px solid #E5DFCF;   /* progress bar */
+}
+
+    .progress-card-head h3 {
+        font-size: 20px;
+        font-weight: 800;
+        color: var(--ink);
+    }
+
+    .progress-card-head p {   /*description*/
+        font-size: 13px;
+        color: #6B6B76;
+        margin-top: 2px;
+    }
+
+.progress-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  /* this align 4 */
+    gap: 24px;
+}
+
+.progress-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.progress-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;       /*边框圆角 */
+    border: 1px solid #E5DFCF;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.icon-yellow {
+    background: var(--icon_yellow);
+}
+
+.icon-mint {
+    background: var(--icon_mint);
+}
+
+.icon-coral {
+    background: var(--icon_coral);
+}
+
+.icon-purple {
+    background: var(--icon_purple);
+}
+
+.progress-num {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.1;
+}
+
+.progress-of {
+    font-size: 14px;
+    font-weight: 400;
+    color: #A1A1AA;
+}
+
+.progress-label {
+    font-size: 12px;
+    color: #6B6B76;
+    font-weight: 600;
+    margin-top: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+
+
+
+/* ===== MODULES SECTION ===== */
+.modules-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 30px;
+}
+
+.section-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--coral);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: 40px;
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+    line-height: 1.1;
+}
+
+.section-subtitle {
+    font-size: 17px;
+    color: #6B6B76;
+    margin-bottom: 48px;
+    max-width: 560px;
+    line-height: 1.6;
+}
+
+.modules-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.module-card {
+    background: var(--cream);
+    border: 1px solid #E5DFCF;
+    border-radius: 16px;
+    padding: 28px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: all 0.2s;
+    position: relative;
+    display: block;
+}
+
+    .module-card:hover {
+        border-color: var(--navy);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+        background: white;
+    }
+
+.module-num {
+    font-size: 42px;
+    font-weight: 800;
+    color: #E5DFCF;
+    font-style: italic;
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+.module-card:hover .module-num {
+    color: var(--coral);
+}
+
+.module-icon {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.module-card h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--ink);
+    margin-bottom: 8px;
+    max-width: calc(100% - 50px);
+}
+
+.module-card p {
+    font-size: 14px;
+    color: #6B6B76;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.module-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid #E5DFCF;
+}
+
+.pill {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.pill-beginner {
+    background: #D3F9D8;
+    color: #2B6C3E;
+}
+
+.pill-intermediate {
+    background: #FFF3BF;
+    color: #7A5C00;
+}
+
+.pill-advanced {
+    background: #FFE0D6;
+    color: #8B3A2A;
+}
+
+.module-time {
+    font-size: 13px;
+    color: #A1A1AA;
+    font-weight: 600;
+}
+
+
+/* ===== FOOTER ===== */
+.footer {
+    background: var(--ink);
+    color: white;
+    padding: 60px 30px 32px;
+    margin-top: 80px;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-brand .brand {
+    color: white;
+    margin-bottom: 12px;
+    display: inline-flex;
+}
+
+.footer-brand .brand-mark {
+    background: var(--coral);
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    max-width: 300px;
+}
+
+.footer-col h5 {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 16px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 10px;
+}
+
+.footer-col a {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    transition: color 0.2s;
+}
+
+    .footer-col a:hover {
+        color: white;
+    }
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 24px auto 0;
+    font-size: 13px;
+    color: rgba(255,255,255,0.3);
+}
