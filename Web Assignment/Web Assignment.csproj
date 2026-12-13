@@ -124,6 +124,14 @@
     <Compile Include="Default.aspx.designer.cs">
       <DependentUpon>Default.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Db.cs" />
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
     <Compile Include="register.aspx.cs">
       <DependentUpon>register.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -157,6 +165,9 @@
     <Content Include="about2.html" />
     <Content Include="Background_Design.html" />
     <Content Include="register.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="auth.css" />
+    <Content Include="style.css" />
     <Content Include="StyleSheet.css" />
     <Content Include="test.aspx" />
     <Content Include="Tutorial.aspx" />

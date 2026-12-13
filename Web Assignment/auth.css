@@ -1,0 +1,50 @@
+﻿/* Styles for the Register and Login forms (uses the colour variables from StyleSheet.css) */
+.navbar {
+    display: flex;
+    gap: 24px;
+    padding: 18px 40px;
+    background: var(--floralwhite);
+    border-bottom: 1px solid var(--line);
+}
+.navbar a { color: var(--navy); font-weight: 700; text-decoration: none; }
+.navbar a:hover { color: var(--coral); }
+
+.container {
+    max-width: 440px;
+    margin: 48px auto;
+    padding: 32px 36px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(26, 29, 46, 0.06);
+}
+.container h2 { margin-top: 0; color: var(--ink); }
+.container a { color: var(--coral); font-weight: 700; }
+
+.input-box {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 6px 0 2px;
+    padding: 10px 12px;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+.input-box:focus { outline: 2px solid var(--navy); border-color: transparent; }
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 800;
+    color: #fff;
+    background: var(--navy);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.btn:hover { background: var(--start-learning); }
+
+footer { text-align: center; color: #888; padding: 24px; }

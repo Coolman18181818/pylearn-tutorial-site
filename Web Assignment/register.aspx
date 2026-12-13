@@ -5,7 +5,9 @@
 <html>
 <head runat="server">
     <title>Register - PyLearn</title>
-    <link href="style.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="StyleSheet.css" rel="stylesheet" />
+    <link href="auth.css" rel="stylesheet" />
 </head>
 <body>
     <form id="form1" runat="server">

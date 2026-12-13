@@ -18,10 +18,10 @@
                 PyLearn
             </a>
             <div class="nav-links">
-                <a href="#" class="nav-link">Curriculum</a>
+                <a href="#curriculum" class="nav-link">Curriculum</a>
                 <a href="#" class="nav-link">FAQ</a>
-                <a href="#" class="nav-link">Register</a>
-                <a href="#" class="nav-link">Log-in</a>
+                <a href="Register.aspx" class="nav-link">Register</a>
+                <a href="Login.aspx" class="nav-link">Log-in</a>
             </div>
         </div>
     </nav> 
